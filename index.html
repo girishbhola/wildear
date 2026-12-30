@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbfbf7">
+<meta name="author" content="Girish Bhola">
+<meta name="copyright" content="© Girish Bhola">
+<title>WildEar — Animal call listener</title>
+<meta name="description" content="Listen to an animal call on your device and explore evidence about what it may mean.">
+<link rel="icon" type="image/svg+xml" href="paw.svg">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#listen" aria-label="WildEar home"><img src="paw.svg" alt="" width="43" height="43">WildEar</a>
+<nav aria-label="Main"><a href="#listen" class="active"><i data-i="wave"></i>Listen</a><a href="#guide"><i data-i="book"></i>Field guide</a></nav>
+<button id="help" aria-label="How it works"><i data-i="help"></i><span>How it works</span></button>
+</div></header>
+<main class="wrap">
+<section id="listener">
+<div class="shell">
+<div class="hero">
+<div class="art" aria-hidden="true"></div>
+<div class="herocontent">
+<div id="start">
+<div class="eyebrow"><i data-i="wave"></i>Animal call analyzer</div>
+<h1>What’s that sound?</h1>
+<p class="intro">Record or upload an animal call to explore what it might mean.</p>
+<div class="actions"><button class="primary" id="record"><i data-i="mic"></i>Record audio</button><button class="secondary" id="upload"><i data-i="upload"></i>Upload audio</button></div>
+<div class="sub"><i data-i="shield"></i>Audio stays on your device</div>
+</div>
+<div id="stage" hidden></div>
+<input type="file" accept="audio/*,.wav,.webm,.m4a,.mp3,.flac,.ogg,.aac" hidden id="file">
+<p role="alert" id="error" hidden></p>
+</div>
+</div>
+<div id="context">
+<div class="contextTitle"><i data-i="sliders"></i><b>Add context</b><span>Optional</span></div>
+<label><span class="sr">Animal</span><i data-i="paw"></i><select id="animal"><option value="">Animal · Auto-detect</option></select><i data-i="down"></i></label>
+<label><span class="sr">Situation</span><i data-i="sun"></i><select id="situation"><option value="">Select situation</option><option>Feeding</option><option>Stranger nearby</option><option>Alone</option><option>Injured</option><option>Mating season</option><option>With young</option></select><i data-i="down"></i></label>
+</div>
+<div id="hint" hidden></div>
+</div>
+<div id="sampleBar"><span>Try a sample</span><div id="sampleBtns"></div></div>
+</section>
+<section id="library">
+<div class="sectionHead"><h2 id="guideTitle">Animal field guide</h2><button id="seeAll">View all</button></div>
+<div id="filters" hidden><label class="search"><i data-i="search"></i><input type="search" id="query" placeholder="Search animals or calls" aria-label="Search animals or calls"></label><div id="tags"></div></div>
+<div id="cards"></div>
+</section>
+<aside class="caution"><i data-i="info"></i><div>Calls can have several meanings. If you see signs of pain or distress, contact a vet or local wildlife professional.</div></aside>
+</main>
+<footer class="wrap"><span class="publisher">© Girish Bhola</span><button id="methods">Evidence &amp; accuracy</button></footer>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="modalTop"><button class="icon" aria-label="Close" id="close"><i data-i="close"></i></button></div><div id="content"></div></dialog>
+<div id="status" role="status" class="sr"></div>
+<noscript>Enable JavaScript to use the listener and field guide.</noscript>
+<script type="module" src="app.mjs"></script>
+</body></html>

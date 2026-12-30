@@ -1,0 +1,842 @@
+[
+ {
+  "name": "Dog",
+  "scope": "Domestic dogs. Call patterns overlap across dogs and situations. A growl or bark cannot tell you whether it is safe to approach.",
+  "calls": [
+   {
+    "call": "Bark",
+    "features": "Abrupt bursts. In one study, barks at a stranger tended to be lower and longer than play or isolation barks.",
+    "context": "A stranger at the door, time alone or play.",
+    "meaning": "The dog may be reacting to something nearby or trying to get attention.",
+    "mood": "Possibly alert or excited",
+    "alt": "Dogs also bark during play or when separated from people.",
+    "action": "Give the dog space and check what changed nearby. Let the owner manage introductions.",
+    "grade": "Moderate",
+    "source": "Yin & McCowan (2004) · Barking in domestic dogs",
+    "url": "https://doi.org/10.1016/j.anbehav.2003.07.016"
+   },
+   {
+    "call": "Growl",
+    "features": "Low and rough. Growls during play tend to come in shorter, faster bursts.",
+    "context": "Guarding food, facing a stranger or playing.",
+    "meaning": "The dog may be asking for more space, especially around food.",
+    "mood": "Possibly defensive",
+    "alt": "Dogs also growl during play. A recording cannot establish safety.",
+    "action": "Pause the interaction. Do not reach for food or a toy. Give the dog an exit.",
+    "grade": "Strong",
+    "source": "Faragó et al. (2010) · Food guarding and growls",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0003347210000102"
+   },
+   {
+    "call": "Whine",
+    "features": "Thin, high notes, sometimes in bouts.",
+    "context": "An owner has left the room.",
+    "meaning": "A dog left alone may be trying to make contact.",
+    "mood": "Possibly unsettled",
+    "alt": "Discomfort is also possible. The sound alone cannot identify a cause.",
+    "action": "Check calmly from a safe distance. Seek veterinary advice for signs of pain or distress.",
+    "grade": "Moderate",
+    "source": "Pongrácz et al. (2017) · Whining during separation",
+    "url": "https://doi.org/10.1016/j.applanim.2017.07.002"
+   }
+  ],
+  "ref": {
+   "path": "bark.wav",
+   "label": "Bark",
+   "source": "https://freesound.org/people/nfrae/sounds/100032/",
+   "author": "nfrae (CC0), rose_bark.wav via Piczak, ESC-10",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "change": "Original ESC-10 excerpt 1-100032-A-0."
+  }
+ },
+ {
+  "name": "Cat",
+  "scope": "Domestic cats. Check the cat’s usual behavior and posture. Even a purring cat can need help.",
+  "calls": [
+   {
+    "call": "Meow",
+    "features": "Voiced, with a changing pitch and highly variable length.",
+    "context": "Often directed at a person during a routine interaction.",
+    "meaning": "The cat may be trying to get your attention.",
+    "mood": "Unclear from a meow alone",
+    "alt": "A meal, play or contact with you may be on its mind.",
+    "action": "Check the usual routine and give the cat a choice about coming closer.",
+    "grade": "Moderate",
+    "source": "Scientific Reports (2025) · Variation in meows and purrs",
+    "url": "https://www.nature.com/articles/s41598-025-31536-7"
+   },
+   {
+    "call": "Purr",
+    "features": "A quiet, low, rhythmic vibration that can continue across breaths.",
+    "context": "Resting near a familiar person or being stroked.",
+    "meaning": "A relaxed cat may be enjoying close contact.",
+    "mood": "Possibly comfortable",
+    "alt": "Cats can purr when seeking food or when stressed or in pain.",
+    "action": "Let the cat choose contact. If it seems in pain or distress, contact a vet even if it purrs.",
+    "grade": "Moderate",
+    "source": "Cats Protection · Why does my cat purr?",
+    "url": "https://www.cats.org.uk/cats-blog/why-does-my-cat-purr"
+   },
+   {
+    "call": "Hiss",
+    "features": "A sudden rush of air, with little clear pitch.",
+    "context": "An unwanted approach or a perceived threat.",
+    "meaning": "The cat may be warning someone to move away.",
+    "mood": "Possibly frightened or defensive",
+    "alt": "Unexpected handling or discomfort may also trigger hissing.",
+    "action": "Step back. Avoid picking the cat up or blocking its escape route.",
+    "grade": "Moderate",
+    "source": "Cats Protection · Why is my cat hissing?",
+    "url": "https://www.cats.org.uk/cats-blog/why-is-my-cat-hissing"
+   }
+  ],
+  "ref": {
+   "path": "meow.wav",
+   "label": "Meow",
+   "source": "https://doi.org/10.5281/zenodo.4008297",
+   "author": "Ludovico et al. (2020), CatMeows 1.0.2",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "change": "Original file I_BLE01_EU_FN_DEL01_218."
+  }
+ },
+ {
+  "name": "Cow",
+  "scope": "Domestic cattle. The strongest evidence here comes from cows and calves. Pitch varies by individual and cannot identify the caller on its own.",
+  "calls": [
+   {
+    "call": "Moo",
+    "features": "Sustained, voiced sound. Higher maternal calls averaged about 153 Hz in one herd.",
+    "context": "A calf is out of sight, often before nursing.",
+    "meaning": "If a cow and calf are apart, one may be calling to the other.",
+    "mood": "Unclear from the call alone",
+    "alt": "A calf may be calling before suckling. Lower calls also occur when the pair are close.",
+    "action": "Watch from outside the enclosure. Keep clear of the space between cow and calf.",
+    "grade": "Moderate",
+    "source": "Padilla de la Torre et al. (2015) · Cattle contact calls",
+    "url": "https://doi.org/10.1016/j.applanim.2014.11.017"
+   },
+   {
+    "call": "Low moo",
+    "features": "Lower pitch, about 81 Hz on average in one study. Mouth closed or slightly open.",
+    "context": "A cow is close to her young calf, especially in the first few weeks.",
+    "meaning": "This can help a cow keep in touch with her calf at close range.",
+    "mood": "Unclear from pitch alone",
+    "alt": "A deeper voice may also reflect the individual animal. Check whether a calf is nearby.",
+    "action": "Let the pair stay together undisturbed. Observe from a safe distance.",
+    "grade": "Moderate",
+    "source": "Padilla de la Torre et al. (2015) · Cattle contact calls",
+    "url": "https://doi.org/10.1016/j.applanim.2014.11.017"
+   }
+  ],
+  "ref": {
+   "path": "calls/cow.wav",
+   "label": "Moo",
+   "source": "https://commons.wikimedia.org/wiki/File:Mudchute_cow_1.ogg",
+   "author": "Secretlondon",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Horse",
+  "scope": "Domestic horses. Both separation and reunion can produce a whinny. Average pitch and duration differ, but the calls overlap.",
+  "calls": [
+   {
+    "call": "Whinny",
+    "features": "Two pitches can sound together. Separation calls tended to last a little longer.",
+    "context": "Another horse leaves, disappears from view or returns.",
+    "meaning": "The horse may be calling out to a companion that has left.",
+    "mood": "Possibly excited or unsettled",
+    "alt": "Horses also whinny when a companion returns.",
+    "action": "Watch where the horse is looking. Stay clear of gates and give it room to move.",
+    "grade": "Strong",
+    "source": "Briefer et al. (2015) · Horse whinnies",
+    "url": "https://doi.org/10.1038/srep09989"
+   },
+   {
+    "call": "Snort",
+    "features": "A flutter of air as the nostrils vibrate during an exhale.",
+    "context": "Relaxed grazing outdoors or entering new pasture.",
+    "meaning": "A snort during relaxed grazing may go with feeling comfortable.",
+    "mood": "Possibly relaxed",
+    "alt": "Snorting also varied with temperature and changes in pasture.",
+    "action": "Observe the horse’s posture from a distance. Keep the grazing area undisturbed.",
+    "grade": "Limited",
+    "source": "Hausberger et al. (2026) · Snorts and outdoor comfort",
+    "url": "https://doi.org/10.1007/s00114-026-02113-3"
+   }
+  ],
+  "ref": {
+   "path": "calls/horse.wav",
+   "label": "Whinny",
+   "source": "https://commons.wikimedia.org/wiki/File:Wiehern.ogg",
+   "author": "Hü",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Goat",
+  "scope": "Domestic goats. Bleats overlap across pleasant and unpleasant situations. A single call cannot tell them apart.",
+  "calls": [
+   {
+    "call": "Bleat",
+    "features": "A voiced call with varying pitch, made with the mouth open or closed.",
+    "context": "Separated from other goats or waiting for food.",
+    "meaning": "A goat away from the herd may be trying to keep in touch.",
+    "mood": "Possibly eager or unsettled",
+    "alt": "Goats may also bleat while waiting for a meal or when they cannot reach food.",
+    "action": "Look for nearby herd mates or a feeding routine. Let the keeper check any unexpected separation.",
+    "grade": "Moderate",
+    "source": "Laurijs et al. (2021) · Farm animal vocalisations",
+    "url": "https://doi.org/10.1016/j.applanim.2021.105264"
+   },
+   {
+    "call": "Gobble",
+    "features": "A throaty, guttural sound.",
+    "context": "Courtship during the breeding season.",
+    "meaning": "This may be part of courtship if the goat is displaying to a potential mate.",
+    "mood": "Unclear",
+    "alt": "Other throaty noises can sound similar. Without courtship behaviour the purpose is uncertain.",
+    "action": "Stay outside the pen and let the goats move freely.",
+    "grade": "Limited",
+    "source": "Celozzi et al. (2022) · Goat communication review",
+    "url": "https://doi.org/10.3390/ani12060774"
+   }
+  ],
+  "ref": {
+   "path": "calls/goat.wav",
+   "label": "Bleating herd",
+   "source": "https://commons.wikimedia.org/wiki/File:Herd_of_goats_bleating.ogg",
+   "author": "stephan, PDSounds",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Sheep",
+  "scope": "Domestic sheep. Ewes and lambs use their voices to recognise one another. A loud bleat can occur at both separation and reunion.",
+  "calls": [
+   {
+    "call": "Bleat",
+    "features": "Pitch varies. Higher bleats are typically made with the mouth open.",
+    "context": "A sheep is isolated or a ewe has lost sight of her lamb.",
+    "meaning": "A separated sheep may be calling to its flock or lamb.",
+    "mood": "Possibly excited or unsettled",
+    "alt": "A similar high bleat can occur when sheep meet again.",
+    "action": "Check from a distance for separation. Avoid chasing or moving the sheep.",
+    "grade": "Moderate",
+    "source": "Laurijs et al. (2021) · Farm animal vocalisations",
+    "url": "https://doi.org/10.1016/j.applanim.2021.105264"
+   },
+   {
+    "call": "Low bleat",
+    "features": "Low pitch, with a distinctive tone and changes in loudness from each ewe.",
+    "context": "A ewe and her newborn lamb are together.",
+    "meaning": "The ewe’s voice may help her lamb recognise her.",
+    "mood": "Unclear",
+    "alt": "A low call may also keep the pair in contact. The sound alone cannot confirm their relationship.",
+    "action": "Keep the path between ewe and lamb clear and let them stay together.",
+    "grade": "Strong",
+    "source": "Sèbe et al. (2010) · Early recognition by lambs",
+    "url": "https://doi.org/10.1016/j.anbehav.2010.01.021"
+   }
+  ],
+  "ref": {
+   "path": "calls/sheep.wav",
+   "label": "Bleat",
+   "source": "https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg",
+   "author": "earthcalling / PDSounds",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Pig",
+  "scope": "Domestic pigs. The same call can occur in different situations. Age, activity and the surrounding group all matter.",
+  "calls": [
+   {
+    "call": "Grunt",
+    "features": "A low oink, short or drawn out, with steady or changing pitch.",
+    "context": "Eating, exploring or nursing piglets.",
+    "meaning": "This can be part of ordinary feeding or exploring.",
+    "mood": "Unclear from a grunt alone",
+    "alt": "A sow may be signalling to piglets that they can nurse. Grunting can also occur in unpleasant situations.",
+    "action": "Observe the group from outside the pen. Give sows and piglets space.",
+    "grade": "Moderate",
+    "source": "Laurijs et al. (2021) · Farm animal vocalisations",
+    "url": "https://doi.org/10.1016/j.applanim.2021.105264"
+   },
+   {
+    "call": "Squeal",
+    "features": "High and often loud, with a steadier pitch than a scream.",
+    "context": "Young pigs during isolation or other stressful events.",
+    "meaning": "A pig may be distressed, especially if it has been separated.",
+    "mood": "Possibly distressed",
+    "alt": "Discomfort is another possibility. A squeal alone cannot identify the cause.",
+    "action": "Alert the keeper. If there are signs of pain or distress, contact a vet promptly.",
+    "grade": "Moderate",
+    "source": "Laurijs et al. (2021) · Farm animal vocalisations",
+    "url": "https://doi.org/10.1016/j.applanim.2021.105264"
+   }
+  ],
+  "ref": {
+   "path": "calls/pig.wav",
+   "label": "Grunt",
+   "source": "https://commons.wikimedia.org/wiki/File:Pig_grunt_-_Erdie.ogg",
+   "author": "erdie",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Chicken",
+  "scope": "Domestic hens and roosters. The cluck described here is specific to hens with chicks. Crowing patterns vary with social setting.",
+  "calls": [
+   {
+    "call": "Cluck",
+    "features": "Short notes repeated in a slow, regular rhythm.",
+    "context": "A hen moves with her chicks during the day.",
+    "meaning": "A mother hen may be encouraging her chicks to follow and stay together.",
+    "mood": "Unclear",
+    "alt": "She may also cluck more when her chicks are unsettled. Without a brood the purpose is uncertain.",
+    "action": "Give the brood room. Check from a distance whether any chicks are cut off from the hen.",
+    "grade": "Strong",
+    "source": "Edgar et al. (2016) · Maternal care in chickens",
+    "url": "https://doi.org/10.3390/ani6010002"
+   },
+   {
+    "call": "Crow",
+    "features": "A distinctive multi-note call that may be answered by other roosters.",
+    "context": "Often just before dawn or after another rooster calls.",
+    "meaning": "The rooster may be announcing his presence to nearby birds.",
+    "mood": "Unclear",
+    "alt": "Light or a nearby crow can also prompt the call. Group rank affects who calls first.",
+    "action": "Let the birds settle. Avoid playing calls back to provoke a response.",
+    "grade": "Moderate",
+    "source": "Shimmura et al. (2015) · Predawn crowing",
+    "url": "https://doi.org/10.1038/srep11683"
+   }
+  ],
+  "ref": {
+   "path": "calls/chicken.wav",
+   "label": "Rooster",
+   "source": "https://freesound.org/people/dobroide/sounds/39923/",
+   "author": "dobroide (CC BY), 20070812.rooster.wav via Piczak, ESC-10",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "change": "Original ESC-10 excerpt 1-39923-A-1."
+  }
+ },
+ {
+  "name": "Duck",
+  "scope": "These descriptions are for mallards. Male mallards have a quieter, raspier call. Other ducks can sound very different.",
+  "calls": [
+   {
+    "call": "Quack",
+    "features": "A female mallard’s series of quacks starts loud and falls in volume and pitch.",
+    "context": "An adult female is near her mate or flock.",
+    "meaning": "She may be keeping in touch with her mate.",
+    "mood": "Unclear",
+    "alt": "She may be calling to the wider flock. A single quack gives little context.",
+    "action": "Watch from the bank. Give ducks a clear route to the water.",
+    "grade": "Moderate",
+    "source": "American Bird Conservancy · Mallard sounds",
+    "url": "https://abcbirds.org/birds/mallard/"
+   },
+   {
+    "call": "Duckling whistle",
+    "features": "A soft, very high whistle.",
+    "context": "A mallard duckling reacts to a disturbance.",
+    "meaning": "The duckling may be alarmed.",
+    "mood": "Possibly alarmed",
+    "alt": "A nearby bird may be making the sound. The trigger is uncertain.",
+    "action": "Back away and keep pets clear. If the duckling appears injured, contact a wildlife rehabilitator.",
+    "grade": "Moderate",
+    "source": "Cornell Lab of Ornithology · Mallard sounds",
+    "url": "https://www.allaboutbirds.org/guide/Mallard/sounds"
+   }
+  ],
+  "ref": {
+   "path": "calls/duck.wav",
+   "label": "Mallard call",
+   "source": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_-_Mallard_-_XC62258.ogg",
+   "author": "Jonathon Jongsma",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Donkey",
+  "scope": "Domestic donkeys. Brays serve several purposes. Descriptions of quieter calls draw on older observations of donkeys and wild asses.",
+  "calls": [
+   {
+    "call": "Bray",
+    "features": "A loud, far-carrying hee-haw with an individual sound.",
+    "context": "Apart from companions or anticipating a familiar routine.",
+    "meaning": "A donkey that is alone may be calling to its companions.",
+    "mood": "Possibly expectant or unsettled",
+    "alt": "Braying can also accompany feeding time, attention from a keeper or attempts to attract a mate.",
+    "action": "Look for a change in routine or a missing companion. Ask the keeper before approaching.",
+    "grade": "Moderate",
+    "source": "The Donkey Sanctuary (2018) · The Clinical Companion of the Donkey, p. 20",
+    "url": "https://www.saeva.co.za/wp-content/uploads/2019/03/the-clinical-companion-of-the-donkey-UK-17.09.2018-WEB.pdf#page=20"
+   },
+   {
+    "call": "Whuffle",
+    "features": "Quiet and breathy, without a clear musical pitch.",
+    "context": "Approaching or searching.",
+    "meaning": "This quiet sound may accompany a donkey approaching another animal.",
+    "mood": "Unclear",
+    "alt": "It can also occur while searching. Its precise purpose is uncertain.",
+    "action": "Keep a comfortable distance and leave an open path for the donkey.",
+    "grade": "Limited",
+    "source": "Klingel (1977) · Communication in Perissodactyla",
+    "url": "https://publish.iupress.indiana.edu/read/how-animals-communicate/section/d229e9d3-de1e-481e-9652-b5d5210fb8c3"
+   }
+  ],
+  "ref": {
+   "path": "calls/donkey.wav",
+   "label": "Bray",
+   "source": "https://commons.wikimedia.org/wiki/File:157763_felix-blume_a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav",
+   "author": "Félix Blume",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Elephant",
+  "scope": "African savanna elephants. A phone may miss the lowest parts of a rumble.",
+  "calls": [
+   {
+    "call": "Trumpet",
+    "features": "A forceful, high brassy burst through the trunk.",
+    "context": "Excited greetings, play or a sudden threat.",
+    "meaning": "The elephant may be reacting strongly to something nearby.",
+    "mood": "Excitement or alarm",
+    "alt": "Social excitement and fear can both lead to trumpeting.",
+    "action": "Keep your distance. On safari, stay in the vehicle and follow your guide.",
+    "grade": "Moderate",
+    "source": "Poole (2011) · Amboseli elephant calls",
+    "url": "https://doi.org/10.7208/chicago/9780226542263.003.0009"
+   },
+   {
+    "call": "Rumble",
+    "features": "Very low, resonant sound, sometimes partly below human hearing.",
+    "context": "Separated herd members exchanging calls.",
+    "meaning": "They may be keeping in touch or coordinating where to meet.",
+    "mood": "Unclear",
+    "alt": "Some rumbles help elephants attract a mate.",
+    "action": "Give the herd space and leave its path clear.",
+    "grade": "Strong",
+    "source": "Soltis (2010) · Elephant communication review",
+    "url": "https://doi.org/10.1002/zoo.20251"
+   }
+  ],
+  "ref": {
+   "path": "calls/elephant.wav",
+   "label": "Trumpet",
+   "source": "https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg",
+   "author": "தகவலுழவன்",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Lion",
+  "scope": "African lions. The order of sounds matters within a series of roars.",
+  "calls": [
+   {
+    "call": "Roar",
+    "features": "Loud repeated calls with an arching pitch that often shorten over the series.",
+    "context": "Long-distance calling between lions.",
+    "meaning": "A lion may be announcing that this area is occupied.",
+    "mood": "Unclear",
+    "alt": "It may be keeping in contact with distant pride members.",
+    "action": "Stay in a protected viewing area. Never follow the sound.",
+    "grade": "Strong",
+    "source": "Growcott et al. (2025) · Lion roar sequences",
+    "url": "https://doi.org/10.1002/ece3.72474"
+   },
+   {
+    "call": "Moan",
+    "features": "An introductory sound with less of a pitch arch than a full roar.",
+    "context": "Just before the first full roar in a series.",
+    "meaning": "The lion may be starting a long-distance calling sequence.",
+    "mood": "Unclear",
+    "alt": "A lone moan cannot establish a territorial or social purpose.",
+    "action": "Keep your distance and follow local ranger advice.",
+    "grade": "Moderate",
+    "source": "Growcott et al. (2025) · Lion roar sequences",
+    "url": "https://doi.org/10.1002/ece3.72474"
+   }
+  ],
+  "ref": {
+   "path": "calls/lion.wav",
+   "label": "Roar in captivity",
+   "source": "https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg",
+   "author": "த*உழவன்",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Tiger",
+  "scope": "Evidence comes mainly from captive tigers. Researchers differ on which loud calls they label as roars.",
+  "calls": [
+   {
+    "call": "Roar",
+    "features": "A loud, forceful call easily confused with a loud moan.",
+    "context": "Rare intense encounters in a study of five Sumatran tigers.",
+    "meaning": "A true roar in this setting may accompany fear or intense aggression.",
+    "mood": "Possibly alarmed",
+    "alt": "A similar loud moan may be a contact call.",
+    "action": "Stay behind a barrier or in your safari vehicle. Alert staff to visible distress.",
+    "grade": "Limited",
+    "source": "Rose et al. (2018) · Sumatran tiger calls",
+    "url": "https://doi.org/10.1080/09524622.2016.1272003"
+   },
+   {
+    "call": "Chuff",
+    "features": "A soft, fluttering puff of air through the nose and lips.",
+    "context": "Close social greetings in captivity.",
+    "meaning": "The tiger may be greeting another individual.",
+    "mood": "Possibly friendly",
+    "alt": "A brief puff alone may be an ordinary breath. It gives no assurance of safety.",
+    "action": "Do not approach or try to draw a response.",
+    "grade": "Limited",
+    "source": "Walsh et al. (2003) · Acoustical Society of America",
+    "url": "https://acoustics.org/pressroom/httpdocs/145th/Walsh2.htm"
+   }
+  ],
+  "ref": {
+   "path": "calls/tiger.wav",
+   "label": "Sumatran tiger vocalizing",
+   "source": "https://commons.wikimedia.org/wiki/File:Sumatran_tiger_(Panthera_tigris_sumatrae)_vocalising.webm",
+   "author": "Brian Gratwicke",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Wolf",
+  "scope": "Gray wolves, including Indian wolves. Dog and wolf sounds can overlap.",
+  "calls": [
+   {
+    "call": "Howl",
+    "features": "A sustained, clear tone that can last several seconds.",
+    "context": "Long-distance calls within or between packs.",
+    "meaning": "Wolves may be keeping track of pack members.",
+    "mood": "Unclear",
+    "alt": "Howling can also signal occupied territory to other packs.",
+    "action": "Listen from a distance. Avoid calling back or playing recordings.",
+    "grade": "Moderate",
+    "source": "Sadhukhan et al. (2019) · Indian wolf calls",
+    "url": "https://doi.org/10.1371/journal.pone.0216186"
+   },
+   {
+    "call": "Bark",
+    "features": "A short, rough, low sound with rapidly changing pitch.",
+    "context": "A possible threat near pups or food.",
+    "meaning": "The wolf may be warning a threat away from its pups.",
+    "mood": "Possibly defensive",
+    "alt": "It may be guarding food or responding to another disturbance.",
+    "action": "Keep well away from wolves, pups and feeding areas.",
+    "grade": "Limited",
+    "source": "Sadhukhan et al. (2019) · Indian wolf calls",
+    "url": "https://doi.org/10.1371/journal.pone.0216186"
+   }
+  ],
+  "ref": {
+   "path": "calls/wolf.wav",
+   "label": "Wolf howls",
+   "source": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg",
+   "author": "US FWS",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Monkey",
+  "scope": "Rhesus macaque only. The acoustic study followed young females, and calls change with age.",
+  "calls": [
+   {
+    "call": "Coo",
+    "features": "A clear tone that typically rises and then falls in pitch.",
+    "context": "Separation from companions or a friendly encounter.",
+    "meaning": "The macaque may be letting others know where it is.",
+    "mood": "Unclear",
+    "alt": "Macaques also coo when they expect food.",
+    "action": "Watch from a distance. Never touch or feed macaques.",
+    "grade": "Moderate",
+    "source": "Schwartz et al. (2022) · Rhesus coos and screams",
+    "url": "https://doi.org/10.1016/j.anbehav.2022.05.017"
+   },
+   {
+    "call": "Scream",
+    "features": "A very high cry, sometimes reaching beyond 8 kHz.",
+    "context": "Receiving aggression during a social conflict.",
+    "meaning": "The caller may be drawing relatives in to help.",
+    "mood": "Possibly distressed",
+    "alt": "Different kinds of conflict can lead to screams. A scream alone cannot establish injury.",
+    "action": "Do not intervene. Contact wildlife staff if an animal appears hurt.",
+    "grade": "Moderate",
+    "source": "Schwartz et al. (2022) · Rhesus coos and screams",
+    "url": "https://doi.org/10.1016/j.anbehav.2022.05.017"
+   }
+  ],
+  "ref": {
+   "path": "calls/monkey.wav",
+   "label": "Rhesus coo",
+   "source": "https://doi.org/10.5061/dryad.7f4p9",
+   "author": "Fukushima et al. (2015), via cgeorgiaw/animal-sounds (AL144.wav)",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz. Original data CC0. Mirror credited under CC BY 4.0."
+  }
+ },
+ {
+  "name": "Dolphin",
+  "scope": "Bottlenose dolphins. Underwater recordings need suitable equipment. A phone misses much of their frequency range.",
+  "calls": [
+   {
+    "call": "Whistle",
+    "features": "A high tone that changes pitch. A signature whistle has a distinctive pattern.",
+    "context": "An identified signature whistle during social contact.",
+    "meaning": "A signature whistle can convey an individual dolphin’s identity.",
+    "mood": "Unclear",
+    "alt": "Dolphins may copy another’s whistle to address them. A lone clip cannot establish whose whistle it is.",
+    "action": "Observe from a distance. Never feed or swim after wild dolphins.",
+    "grade": "Strong",
+    "source": "Janik & Sayigh (2013) · Signature whistle review",
+    "url": "https://doi.org/10.1007/s00359-013-0817-7"
+   },
+   {
+    "call": "Clicks",
+    "features": "Very short underwater pulses with most energy far above human hearing.",
+    "context": "Scanning surroundings using echoes.",
+    "meaning": "The dolphin may be using sound to locate objects underwater.",
+    "mood": "Unclear",
+    "alt": "Echoes may help it find prey or other objects. A click alone cannot identify the target.",
+    "action": "Do not pursue dolphins to record them. Follow local viewing rules.",
+    "grade": "Strong",
+    "source": "Wahlberg et al. (2011) · Bottlenose dolphin sonar",
+    "url": "https://doi.org/10.1121/1.3624822"
+   }
+  ],
+  "ref": {
+   "path": "calls/dolphin.wav",
+   "label": "Bottlenose dolphin whistle",
+   "source": "https://doi.org/10.6084/m9.figshare.5011637",
+   "author": "Marley, Erbe & Salgado Kent (2017), via Liana/fremantle-dolphin-whistles, row 1",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz. Gain increased by 20 dB. Only the lower frequencies are audible here."
+  }
+ },
+ {
+  "name": "Parrot",
+  "scope": "Examples from budgerigars and monk parakeets. Species differ and parrots can imitate other sounds.",
+  "calls": [
+   {
+    "call": "Contact call",
+    "features": "Loud, sweeping note lasting about 0.1–0.3 seconds, mostly at 2–4 kHz.",
+    "context": "A budgerigar separated from a mate or flying with its flock.",
+    "meaning": "It may be trying to locate a companion or stay in touch.",
+    "mood": "Unclear from sound alone",
+    "alt": "Similar notes occur in quieter courtship songs.",
+    "action": "Watch quietly for an answering bird. Avoid playing calls back.",
+    "grade": "Moderate",
+    "source": "Tu et al. (2011) · Budgerigar calls and song",
+    "url": "https://doi.org/10.1121/1.3557035"
+   },
+   {
+    "call": "Warble",
+    "features": "A long, soft song made of many rapidly changing notes.",
+    "context": "A male budgerigar close to another bird, often a female.",
+    "meaning": "It may be courting a nearby bird.",
+    "mood": "Unclear from song alone",
+    "alt": "A short excerpt may sound like a separate contact call.",
+    "action": "Give the pair space and observe without interrupting.",
+    "grade": "Moderate",
+    "source": "Tu et al. (2011) · Budgerigar calls and song",
+    "url": "https://doi.org/10.1121/1.3557035"
+   },
+   {
+    "call": "Squawk",
+    "features": "Loud, rough notes, often overlapping across birds.",
+    "context": "Monk parakeets flying together.",
+    "meaning": "This may be routine flock calling during flight.",
+    "mood": "Unclear",
+    "alt": "Other parrots make similar sounds in different situations.",
+    "action": "Stay clear of flight paths and nests.",
+    "grade": "Limited",
+    "source": "Cornell Lab of Ornithology · Monk Parakeet sounds",
+    "url": "https://www.allaboutbirds.org/guide/Monk_Parakeet/sounds"
+   }
+  ],
+  "ref": {
+   "path": "calls/parrot.wav",
+   "label": "Budgerigar chirping",
+   "source": "https://commons.wikimedia.org/wiki/File:Budgerigar_chirping.ogg",
+   "author": "mary905, PDSounds",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Crow",
+  "scope": "American crow studies. Calls overlap across situations and a recording cannot identify a particular threat.",
+  "calls": [
+   {
+    "call": "Caw",
+    "features": "Notes vary in length and pitch. Territorial exchanges often use mid-length caws.",
+    "context": "Crows calling back and forth across territory boundaries.",
+    "meaning": "In this setting, a crow may be announcing its territory.",
+    "mood": "Unclear",
+    "alt": "Crows also caw around food or in response to a threat.",
+    "action": "Observe from a distance and leave food and nests alone.",
+    "grade": "Moderate",
+    "source": "Mates et al. (2015) · American crow caws",
+    "url": "https://doi.org/10.1080/09524622.2014.933446"
+   },
+   {
+    "call": "Mobbing call",
+    "features": "Longer caws in rapid bursts with short gaps.",
+    "context": "Several crows gathering around a possible threat.",
+    "meaning": "Faster calling may signal more urgency as the group confronts a threat.",
+    "mood": "Possibly on alert",
+    "alt": "Different threats can produce similar calls.",
+    "action": "Move away and keep pets clear of the group.",
+    "grade": "Moderate",
+    "source": "Yorzinski & Vehrencamp (2009) · Crow mob calls",
+    "url": "https://doi.org/10.1525/cond.2009.080057"
+   },
+   {
+    "call": "Begging call",
+    "features": "A high, nasal sound from a young crow.",
+    "context": "A juvenile calling near adults.",
+    "meaning": "A young crow may be asking an adult for food.",
+    "mood": "Unclear",
+    "alt": "A fish crow can sound similar.",
+    "action": "Keep your distance and let the adults return.",
+    "grade": "Moderate",
+    "source": "Cornell Lab of Ornithology · American Crow sounds",
+    "url": "https://www.allaboutbirds.org/guide/American_Crow/sounds"
+   }
+  ],
+  "ref": {
+   "path": "calls/crow.wav",
+   "label": "American crow call",
+   "source": "https://commons.wikimedia.org/wiki/File:American_Crow.ogg",
+   "author": "G McGrane",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Sparrow",
+  "scope": "House sparrow examples. A chirp alone cannot establish the species, sex or purpose of the call.",
+  "calls": [
+   {
+    "call": "Chirp",
+    "features": "A simple cheep or chirrup repeated in a series.",
+    "context": "A male repeatedly singing near a nest site.",
+    "meaning": "It may be advertising the nest site to attract a mate.",
+    "mood": "Unclear",
+    "alt": "Single cheeps also occur during courtship or when yielding to another bird in a flock.",
+    "action": "Stay back from nesting holes and avoid playing sounds.",
+    "grade": "Moderate",
+    "source": "Cornell Lab of Ornithology · House Sparrow sounds",
+    "url": "https://www.allaboutbirds.org/guide/House_Sparrow/sounds"
+   },
+   {
+    "call": "Chatter",
+    "features": "A brief burst of chattering notes.",
+    "context": "A female interacting with another sparrow.",
+    "meaning": "During a chase, she may be driving another female away.",
+    "mood": "Unclear without seeing the interaction",
+    "alt": "She may also chatter when her mate approaches.",
+    "action": "Observe from a distance without separating the birds.",
+    "grade": "Moderate",
+    "source": "Cornell Lab of Ornithology · House Sparrow sounds",
+    "url": "https://www.allaboutbirds.org/guide/House_Sparrow/sounds"
+   }
+  ],
+  "ref": {
+   "path": "calls/sparrow.wav",
+   "label": "House sparrows chirping",
+   "source": "https://commons.wikimedia.org/wiki/File:House_Sparrows_chirping.ogg",
+   "author": "QWerk",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ },
+ {
+  "name": "Frog",
+  "scope": "American bullfrog examples. Frogs have very different calls across species, even in the same pond.",
+  "calls": [
+   {
+    "call": "Croak (advertisement)",
+    "features": "Several resonant croaks with layered tones and varying lengths.",
+    "context": "A male American bullfrog calling in a breeding chorus.",
+    "meaning": "The male may be calling to attract a mate.",
+    "mood": "Unclear",
+    "alt": "The same call helps nearby males recognize each other.",
+    "action": "Listen quietly from a path and avoid disturbing the pond.",
+    "grade": "Moderate",
+    "source": "Simmons (2004) · Bullfrog call recognition",
+    "url": "https://doi.org/10.1121/1.1643366"
+   },
+   {
+    "call": "Growl",
+    "features": "A low growling sound.",
+    "context": "Two male American bullfrogs contesting space.",
+    "meaning": "The growl may be part of a territorial dispute.",
+    "mood": "Possibly defensive",
+    "alt": "Males also use other calls in disputes. A low sound alone is ambiguous.",
+    "action": "Keep clear and avoid playing calls that might provoke a response.",
+    "grade": "Limited",
+    "source": "Bee (2002) · Territorial bullfrogs",
+    "url": "https://doi.org/10.1093/beheco/13.1.109"
+   },
+   {
+    "call": "Alarm squeak",
+    "features": "A very short squeak, sometimes followed by a splash.",
+    "context": "Often a juvenile American bullfrog jumping into water.",
+    "meaning": "It may be escaping a disturbance.",
+    "mood": "Possibly startled",
+    "alt": "Other frogs can squeak too. Without seeing the jump, the cause is unclear.",
+    "action": "Step back from the water and leave the frog alone.",
+    "grade": "Limited",
+    "source": "California Herps · American bullfrog field recordings",
+    "url": "https://www.californiaherps.com/frogs/pages/l.catesbeianus.sounds.html"
+   }
+  ],
+  "ref": {
+   "path": "calls/frog.wav",
+   "label": "Frog chorus",
+   "source": "https://commons.wikimedia.org/wiki/File:Frogs_croak_calling_chorus_at_night.ogg",
+   "author": "JogiAsad",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "change": "Mono WAV excerpt, up to 15 seconds at 16 kHz."
+  }
+ }
+]
